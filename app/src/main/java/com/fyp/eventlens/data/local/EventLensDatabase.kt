@@ -21,7 +21,7 @@ import com.fyp.eventlens.data.local.entity.ScannedEmailEntity
         AccountEntity::class,
     ],
     version = 1,
-    exportSchema = true,
+    exportSchema = false,
 )
 @TypeConverters(RoomConverters::class)
 abstract class EventLensDatabase : RoomDatabase() {

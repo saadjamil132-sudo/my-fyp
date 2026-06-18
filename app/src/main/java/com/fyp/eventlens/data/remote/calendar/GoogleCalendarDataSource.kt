@@ -57,7 +57,7 @@ class GoogleCalendarDataSource @javax.inject.Inject constructor(
             start = EventDateTime().setDateTime(DateTime(startMillis)).setTimeZone(zone.id)
             end = EventDateTime().setDateTime(DateTime(endMillis)).setTimeZone(zone.id)
 
-            organizer?.let { org ->
+            this@toGoogleEvent.organizer?.let { org ->
                 attendees = listOf(EventAttendee().setEmail(extractEmail(org)).setOrganizer(true))
             }
             reminders = GEvent.Reminders().apply {
