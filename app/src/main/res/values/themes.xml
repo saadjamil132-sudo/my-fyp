@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. Material 3 + Compose drives the real colors;
+         this XML theme exists for the splash/window background before Compose loads. -->
+    <style name="Theme.EventLens" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/seed_light</item>
+        <item name="android:windowBackground">@color/surface_light</item>
+        <item name="android:navigationBarColor">@color/surface_light</item>
+    </style>
+</resources>

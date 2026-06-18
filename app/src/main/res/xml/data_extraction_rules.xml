@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Never back up encrypted token store or the secure prefs. -->
+        <exclude domain="sharedpref" path="secure_token_store.xml" />
+        <exclude domain="file" path="datastore/secure_settings.preferences_pb" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="secure_token_store.xml" />
+    </device-transfer>
+</data-extraction-rules>

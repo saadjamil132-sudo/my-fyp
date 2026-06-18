@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seed_light">#4C662B</color>
+    <color name="surface_light">#F9FAEF</color>
+    <color name="surface_dark">#11140E</color>
+    <color name="widget_background">#F2F4E9</color>
+</resources>
